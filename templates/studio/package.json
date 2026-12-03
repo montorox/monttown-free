@@ -1,0 +1,30 @@
+{
+  "name": "monttown-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MontTown: 3D toy-town business explainers (Remotion + three.js)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pmndrs/assets": "^1.7.0",
+    "@react-three/fiber": "9.2.0",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.448",
+    "@remotion/cli": "4.0.448",
+    "@remotion/renderer": "4.0.448",
+    "@remotion/three": "4.0.448",
+    "postprocessing": "6.39.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.448",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "0.170.0",
+    "typescript": "^5.9.3"
+  }
+}

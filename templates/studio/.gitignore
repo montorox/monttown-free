@@ -1,0 +1,6 @@
+node_modules/
+out/*
+!out/.keep
+.venv/
+.tmp/
+.DS_Store
