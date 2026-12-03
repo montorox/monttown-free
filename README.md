@@ -1,5 +1,7 @@
 # MontTown Free
 
+### ⭐ **[Get MontTown Pro on Skool](https://www.skool.com/chris-ife-studio-6145)**: long videos (8+ min), maps, grey-out, thumbnails and an Upload to Socials folder.
+
 Make 3D toy-town business Shorts with Claude Code: companies are store characters with faces, in a tiny cartoon town. You pick a topic and record the voice; Claude writes the script, builds every shot and renders the video in 9:16 and 16:9. Everything runs on your own computer. No image generator, no video generator, no account to pay for.
 
 ## Install (one sentence)
